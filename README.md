@@ -6,13 +6,13 @@ Hoje estou na **SEA Tecnologia**, migrando módulos legados para React e cuidand
 
 ### Ferramentas
 
-| | |
-|---|---|
-| **Front-end** | React, Next.js, TypeScript, React Native, Tailwind CSS |
-| **Back-end** | Node.js, C#, .NET, APIs REST |
-| **Dados** | PostgreSQL, Supabase |
-| **Testes** | Vitest, Jest, Playwright |
-| **Infra** | Docker, GitHub Actions, GitLab CI, Sentry |
+<table>
+  <tr><td><b>Front-end</b></td><td>React, Next.js, TypeScript, React Native, Tailwind CSS</td></tr>
+  <tr><td><b>Back-end</b></td><td>Node.js, C#, .NET, APIs REST</td></tr>
+  <tr><td><b>Dados</b></td><td>PostgreSQL, Supabase</td></tr>
+  <tr><td><b>Testes</b></td><td>Vitest, Jest, Playwright</td></tr>
+  <tr><td><b>Infra</b></td><td>Docker, GitHub Actions, GitLab CI, Sentry</td></tr>
+</table>
 
 ### Projetos
 
